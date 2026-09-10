@@ -1,6 +1,6 @@
 # Privacy Policy – Calculator Leankar
 
-**Last Updated:** Aug 8, 2026.
+**Last Updated:** Sep 10, 2026.
 
 ---
 
@@ -31,7 +31,8 @@ The application does **not** collect:
 
 The application stores **only limited data locally on your device** using SharedPreferences:
 
-* **Calculation History:** Mathematical operations performed by the user.
+* **Calculation History:** Mathematical operations performed by the user in the standard calculator.
+* **Scientific Calculator History:** Mathematical operations performed by the user in the scientific calculator, stored separately from the standard calculator history.
 * **Theme Preference:** Light, dark, or system-default theme selection.
 * **Language Preference:** Selected display language (Portuguese, English, Spanish, Italian, or French).
 * **Ad Consent Status:** Whether you have granted or denied consent for ads, as required by GDPR and LGPD.
@@ -249,8 +250,8 @@ This Privacy Policy is designed to comply with Google Play Store requirements, i
 
 ---
 
-**Effective Date:** Aug 8, 2026
-**Applicable to:** Calculator Leankar v0.10.2+
+**Effective Date:** Sep 10, 2026
+**Applicable to:** Calculator Leankar v0.11.1+
 
 ---
 
@@ -258,7 +259,7 @@ This Privacy Policy is designed to comply with Google Play Store requirements, i
 
 # Política de Privacidade – Calculator Leankar
 
-**Última Atualização:** 8 de agosto de 2026
+**Última Atualização:** 10 de setembro de 2026
 
 ---
 
@@ -289,7 +290,8 @@ O aplicativo **não** coleta:
 
 O aplicativo armazena **apenas dados limitados localmente no seu dispositivo** usando SharedPreferences:
 
-* **Histórico de Cálculos:** Operações matemáticas realizadas pelo usuário.
+* **Histórico de Cálculos:** Operações matemáticas realizadas pelo usuário na calculadora padrão.
+* **Histórico da Calculadora Científica:** Operações matemáticas realizadas pelo usuário na calculadora científica, armazenadas separadamente do histórico da calculadora padrão.
 * **Preferência de Tema:** Seleção de tema claro, escuro ou padrão do sistema.
 * **Preferência de Idioma:** Idioma de exibição selecionado (Português, Inglês, Espanhol, Italiano ou Francês).
 * **Status de Consentimento de Anúncios:** Se você concedeu ou recusou o consentimento para anúncios, conforme exigido pela LGPD e GDPR.
@@ -507,8 +509,8 @@ Esta Política de Privacidade foi elaborada para cumprir os requisitos da Google
 
 ---
 
-**Data de Vigência:** 8 de agosto de 2026
-**Aplicável a:** Calculator Leankar v0.10.2+
+**Data de Vigência:** 10 de setembro de 2026
+**Aplicável a:** Calculator Leankar v0.11.1+
 
 ---
 
@@ -516,7 +518,7 @@ Esta Política de Privacidade foi elaborada para cumprir os requisitos da Google
 
 # Política de Privacidad – Calculator Leankar
 
-**Última Actualización:** 8 de agosto de 2026
+**Última Actualización:** 10 de septiembre de 2026
 
 ---
 
@@ -547,7 +549,8 @@ La aplicación **no** recopila:
 
 La aplicación almacena **solo datos limitados de forma local en su dispositivo** mediante SharedPreferences:
 
-* **Historial de Cálculos:** Operaciones matemáticas realizadas por el usuario.
+* **Historial de Cálculos:** Operaciones matemáticas realizadas por el usuario en la calculadora estándar.
+* **Historial de la Calculadora Científica:** Operaciones matemáticas realizadas por el usuario en la calculadora científica, almacenadas por separado del historial de la calculadora estándar.
 * **Preferencia de Tema:** Selección de tema claro, oscuro o predeterminado del sistema.
 * **Preferencia de Idioma:** Idioma de visualización seleccionado (portugués, inglés, español, italiano o francés).
 * **Estado de Consentimiento de Anuncios:** Si usted ha otorgado o denegado el consentimiento para anuncios, según lo exigido por el GDPR y la LGPD.
@@ -765,8 +768,8 @@ Esta Política de Privacidad está diseñada para cumplir con los requisitos de 
 
 ---
 
-**Fecha de Vigencia:** 8 de agosto de 2026
-**Aplicable a:** Calculator Leankar v0.10.2+
+**Fecha de Vigencia:** 10 de septiembre de 2026
+**Aplicable a:** Calculator Leankar v0.11.1+
 
 ---
 
@@ -774,7 +777,7 @@ Esta Política de Privacidad está diseñada para cumplir con los requisitos de 
 
 # Politique de Confidentialité – Calculator Leankar
 
-**Dernière Mise à Jour :** 8 août 2026
+**Dernière Mise à Jour :** 10 septembre 2026
 
 ---
 
@@ -805,7 +808,8 @@ L'application ne collecte **pas** :
 
 L'application stocke **uniquement des données limitées localement sur votre appareil** via SharedPreferences :
 
-* **Historique des Calculs :** Opérations mathématiques effectuées par l'utilisateur.
+* **Historique des Calculs :** Opérations mathématiques effectuées par l'utilisateur dans la calculatrice standard.
+* **Historique de la Calculatrice Scientifique :** Opérations mathématiques effectuées par l'utilisateur dans la calculatrice scientifique, stockées séparément de l'historique de la calculatrice standard.
 * **Préférence de Thème :** Sélection du thème clair, sombre ou par défaut du système.
 * **Préférence de Langue :** Langue d'affichage sélectionnée (portugais, anglais, espagnol, italien ou français).
 * **Statut de Consentement Publicitaire :** Si vous avez accordé ou refusé votre consentement pour les publicités, comme l'exigent le RGPD et la LGPD.
@@ -1023,5 +1027,264 @@ Cette Politique de Confidentialité est conçue pour respecter les exigences de 
 
 ---
 
-**Date d'Entrée en Vigueur :** 8 août 2026
-**Applicable à :** Calculator Leankar v0.10.2+
+**Date d'Entrée en Vigueur :** 10 septembre 2026
+**Applicable à :** Calculator Leankar v0.11.1+
+
+---
+
+---
+
+# Informativa sulla Privacy – Calculator Leankar
+
+**Ultimo Aggiornamento:** 10 settembre 2026
+
+---
+
+## Introduzione
+
+Questa Informativa sulla Privacy spiega come l'applicazione mobile **Calculator Leankar** ("noi", "nostro" o "l'app") tratta le informazioni quando utilizzi l'applicazione. La privacy dell'utente e la trasparenza sono principi fondamentali di Calculator Leankar.
+
+Utilizzando l'applicazione, accetti questa Informativa sulla Privacy. Se non sei d'accordo con una parte di questa politica, interrompi l'uso dell'app.
+
+---
+
+## Informazioni che Raccogliamo
+
+### Dati Personali
+
+**Calculator Leankar non raccoglie, richiede o memorizza direttamente alcuna informazione personale identificabile.**
+
+L'applicazione **non** raccoglie:
+
+* Nome
+* Indirizzo e-mail
+* Numero di telefono
+* Posizione fisica o precisa
+* Informazioni di contatto
+* Qualsiasi dato di identificazione personale
+
+### Dati Locali dell'App
+
+L'applicazione memorizza **solo dati limitati localmente sul tuo dispositivo** tramite SharedPreferences:
+
+* **Cronologia dei Calcoli:** Operazioni matematiche eseguite dall'utente nella calcolatrice standard.
+* **Cronologia della Calcolatrice Scientifica:** Operazioni matematiche eseguite dall'utente nella calcolatrice scientifica, memorizzate separatamente dalla cronologia della calcolatrice standard.
+* **Preferenza del Tema:** Selezione del tema chiaro, scuro o predefinito di sistema.
+* **Preferenza della Lingua:** Lingua di visualizzazione selezionata (portoghese, inglese, spagnolo, italiano o francese).
+* **Stato del Consenso per gli Annunci:** Se hai concesso o rifiutato il consenso per gli annunci, come richiesto dal GDPR e dalla LGPD.
+* **Ultima Versione dell'App Installata:** Il numero di build dell'app, utilizzato internamente per rilevare una nuova installazione o un aggiornamento (ad esempio, per applicare il tema predefinito dopo un aggiornamento). Questo valore non lascia mai il tuo dispositivo.
+
+Questi dati memorizzati localmente:
+
+* Rimangono esclusivamente sul dispositivo dell'utente
+* Non vengono trasmessi ai nostri server
+* Non vengono condivisi con terze parti da parte nostra
+* Sono interamente sotto il controllo dell'utente
+
+### Dati Inseriti nel Calcolatore IMC (Dati Relativi alla Salute)
+
+Il calcolatore IMC (Indice di Massa Corporea) dell'app ti chiede di inserire il tuo **peso** e la tua **altezza** per calcolare un risultato.
+
+* Questi dati vengono elaborati **solo in memoria**, esclusivamente sul tuo dispositivo, al solo scopo di eseguire il calcolo.
+* **Non vengono salvati** nell'archiviazione locale, **non sono inclusi** nella cronologia dei calcoli, **non vengono trasmessi** a noi e **non vengono condivisi** con terze parti, inclusi i servizi pubblicitari.
+* I valori vengono cancellati non appena esci dalla schermata IMC o azzeri i campi.
+
+### Dati Raccolti da Servizi di Terze Parti
+
+Calculator Leankar utilizza **Unity LevelPlay** (una piattaforma di mediazione pubblicitaria di Unity Technologies, precedentemente ironSource) per mostrare annunci banner. **Questo si applica solo alla versione Android dell'app** — la versione iOS non integra alcun SDK pubblicitario e non mostra annunci.
+
+Quando gli annunci vengono mostrati su Android, Unity LevelPlay e la sua rete pubblicitaria (Unity Ads) possono raccogliere:
+
+* Identificatori pubblicitari (Android Advertising ID)
+* Indirizzo IP
+* Tipo di dispositivo e versione del sistema operativo
+* Informazioni generali sulla posizione (a livello di paese o regione, derivate dall'IP)
+* Dati di interazione con gli annunci (impressioni, clic)
+* Dati diagnostici e sulle prestazioni
+
+Questi dati sono raccolti ed elaborati da Unity Technologies in conformità con la [Informativa sulla Privacy di Unity](https://unity.com/legal/game-player-privacy-policy). Calculator Leankar non ha accesso né controllo sui dati raccolti da Unity.
+
+---
+
+## Consenso per gli Annunci
+
+Per conformarsi al GDPR e alla LGPD, Calculator Leankar presenta una **finestra di dialogo di consenso integrata nell'app** prima di abilitare la pubblicità, invece di affidarsi a qualsiasi piattaforma di consenso di terze parti.
+
+* Al primo avvio, una finestra di dialogo chiede se accetti o rifiuti gli annunci.
+* Se **accetti**, l'SDK di Unity LevelPlay viene inizializzato e possono essere mostrati annunci banner. La tua scelta viene inoltre inoltrata a Unity LevelPlay come segnale di consenso GDPR per la rete Unity Ads.
+* Se **rifiuti**, l'SDK pubblicitario **non viene inizializzato** e **non viene mostrato alcun annuncio** — non esiste un'alternativa di annunci non personalizzati.
+* La tua scelta di consenso viene memorizzata localmente sul tuo dispositivo (come un semplice indicatore accettato/rifiutato) e riapplicata automaticamente ad ogni avvio dell'app. Può essere modificata cancellando i dati locali dell'app, il che fa apparire nuovamente la finestra di dialogo di consenso al successivo avvio.
+* Questo intero flusso si applica solo alla versione Android dell'app, l'unica piattaforma in cui esistono attualmente annunci.
+
+---
+
+## Come Utilizziamo le Informazioni
+
+I dati memorizzati localmente sono utilizzati esclusivamente per:
+
+* Visualizzare la cronologia dei calcoli all'interno dell'app
+* Mantenere le tue preferenze di tema e lingua tra le sessioni
+* Registrare il tuo stato di consenso per gli annunci per conformarsi alle normative sulla privacy applicabili
+* Calcolare il tuo risultato IMC su richiesta, senza conservare i valori inseriti
+
+Nessun dato raccolto da Calculator Leankar viene utilizzato da parte nostra per finalità di analisi, tracciamento, profilazione o pubblicità. L'app non integra alcun SDK di analisi o di segnalazione dei crash.
+
+---
+
+## Condivisione dei Dati
+
+**Calculator Leankar non condivide direttamente i tuoi dati con terze parti.**
+
+Tuttavia, su Android, quando gli annunci sono abilitati dal tuo consenso, **Unity LevelPlay** riceve dati come descritto nella sezione "Dati Raccolti da Servizi di Terze Parti" sopra.
+
+Noi non:
+
+* Vendiamo o affittiamo dati degli utenti
+* Condividiamo dati personali direttamente con partner o inserzionisti
+* Trasmettiamo dati dell'app ai nostri server esterni
+* Elaboriamo dati degli utenti su infrastrutture remote controllate da noi
+
+---
+
+## Archiviazione e Sicurezza dei Dati
+
+### Archiviazione
+
+Tutti i dati dell'app vengono memorizzati localmente sul dispositivo dell'utente. Calculator Leankar non utilizza archiviazione cloud, database remoti o server propri.
+
+### Misure di Sicurezza
+
+Applichiamo misure tecniche adeguate, tra cui:
+
+* Pratiche di codifica sicura
+* Validazione degli input
+* Gestione degli errori per preservare l'integrità dei dati
+
+### Cancellazione dei Dati
+
+Gli utenti possono cancellare i dati memorizzati localmente in qualsiasi momento:
+
+* Utilizzando la funzione **Cancella Cronologia** all'interno dell'app
+* Cancellando i dati dell'app tramite le impostazioni di sistema del dispositivo
+* Disinstallando l'applicazione, il che rimuove automaticamente tutti i dati locali
+
+Nota: i dati relativi agli annunci raccolti da Unity LevelPlay sono soggetti alle politiche di conservazione ed eliminazione di Unity e si applicano solo alla versione Android dell'app.
+
+---
+
+## Autorizzazioni dell'App
+
+Calculator Leankar richiede solo le autorizzazioni necessarie per il suo funzionamento. Le autorizzazioni seguenti si applicano alla versione **Android**; la versione iOS non ne richiede nessuna, poiché non ha alcuna integrazione pubblicitaria.
+
+| Autorizzazione | Finalità |
+|---|---|
+| `INTERNET` | Necessaria a Unity LevelPlay per caricare e mostrare annunci banner |
+| `com.google.android.gms.permission.AD_ID` | Consente l'accesso all'Android Advertising ID, utilizzato da Unity LevelPlay per la consegna e la misurazione degli annunci |
+
+L'applicazione **non** richiede l'accesso a:
+
+* Fotocamera
+* Microfono
+* Servizi di localizzazione
+* Contatti
+* Archiviazione esterna
+* Foto, media o file
+
+---
+
+## Servizi di Terze Parti
+
+Calculator Leankar integra il seguente servizio di terze parti:
+
+### Unity LevelPlay (Unity Technologies)
+
+* **Finalità:** Mostrare annunci banner all'interno della versione Android dell'app
+* **Fornitore:** Unity Technologies (precedentemente ironSource)
+* **Dati raccolti:** Come descritto in "Dati Raccolti da Servizi di Terze Parti"
+* **Informativa sulla Privacy:** [https://unity.com/legal/game-player-privacy-policy](https://unity.com/legal/game-player-privacy-policy)
+* **Opt-out:** Puoi rifiutare gli annunci nella finestra di dialogo di consenso in-app (non avverrà alcun annuncio né raccolta di dati correlata), e puoi reimpostare o limitare il tuo Android Advertising ID nelle impostazioni del tuo dispositivo (Impostazioni Google → Annunci)
+
+Non viene utilizzato alcun altro servizio di analisi, segnalazione crash, social media o autenticazione di terze parti.
+
+---
+
+## Privacy dei Minori
+
+Calculator Leankar è un'applicazione per il pubblico generale. Poiché non raccogliamo direttamente dati personali da alcun utente, l'app non raccoglie consapevolmente informazioni da minori di 13 anni (o l'età applicabile nella tua giurisdizione).
+
+I contenuti pubblicitari veicolati tramite Unity LevelPlay su Android sono soggetti alle politiche familiari e sui contenuti di Unity. Se sei un genitore o tutore e hai preoccupazioni riguardo ai contenuti pubblicitari, puoi rifiutare completamente gli annunci nella finestra di dialogo di consenso dell'app, il che interrompe ogni raccolta di dati correlata alla pubblicità.
+
+---
+
+## Conformità Legale
+
+Calculator Leankar è progettato per rispettare i principi di:
+
+* **GDPR** (Regolamento Generale sulla Protezione dei Dati – Unione Europea)
+* **LGPD** (Lei Geral de Proteção de Dados – Brasile)
+
+Incluso:
+
+* Privacy per impostazione predefinita e fin dalla progettazione
+* Minimizzazione dei dati
+* Trasparenza e controllo dell'utente
+* Base giuridica per il trattamento dei dati (consenso esplicito in-app prima di abilitare gli annunci)
+
+---
+
+## Modifiche a Questa Informativa sulla Privacy
+
+Questa Informativa sulla Privacy può essere aggiornata per riflettere modifiche alle funzionalità dell'app o ai requisiti legali applicabili. Eventuali modifiche saranno pubblicate su questa pagina con una data di revisione aggiornata.
+
+Consigliamo di rivedere periodicamente questa politica.
+
+---
+
+## Diritti dell'Utente
+
+Ai sensi del GDPR e della LGPD, hai il diritto di:
+
+* **Accedere** ai dati memorizzati localmente nell'app
+* **Eliminare** i dati memorizzati localmente in qualsiasi momento (vedi "Cancellazione dei Dati")
+* **Revocare il consenso** per gli annunci in qualsiasi momento, cancellando i dati locali dell'app, il che fa riapparire la finestra di dialogo di consenso
+* **Smettere di utilizzare** l'applicazione liberamente
+
+Per i dati raccolti da Unity LevelPlay, esercita i tuoi diritti direttamente tramite gli strumenti indicati nella [Informativa sulla Privacy di Unity](https://unity.com/legal/game-player-privacy-policy).
+
+---
+
+## Trasferimenti Internazionali di Dati
+
+Calculator Leankar in sé non effettua trasferimenti internazionali di dati. Tuttavia, su Android, Unity LevelPlay può trasferire dati a server negli Stati Uniti e in altri paesi. Tali trasferimenti sono disciplinati dai meccanismi di trasferimento dei dati di Unity Technologies, in conformità con il GDPR e le leggi applicabili.
+
+---
+
+## Cookie e Tecnologie di Tracciamento
+
+Calculator Leankar **non** utilizza cookie o pixel di tracciamento direttamente. Su Android, Unity LevelPlay può utilizzare l'Android Advertising ID e tecnologie simili per fornire e misurare gli annunci, ma solo se hai accettato gli annunci nella finestra di dialogo di consenso dell'app. La versione iOS non utilizza alcun identificatore pubblicitario o tecnologia di tracciamento.
+
+---
+
+## Informazioni di Contatto
+
+Se hai domande su questa Informativa sulla Privacy o sulle nostre pratiche in materia di privacy, contatta:
+
+**Sviluppatore:** Leankar.dev
+**E-mail:** [leankar.dev@gmail.com](mailto:leankar.dev@gmail.com)
+**GitHub:** [https://github.com/Leankar-dev/calculator_leankar](https://github.com/Leankar-dev/calculator_leankar)
+
+---
+
+## Conformità con Google Play
+
+Questa Informativa sulla Privacy è stata redatta per conformarsi ai requisiti del Google Play Store, tra cui:
+
+* Divulgazioni accurate nella sezione Data Safety
+* Divulgazione chiara e trasparente degli SDK di terze parti (Unity LevelPlay)
+* Dichiarazione esplicita delle pratiche di consenso per gli annunci
+* Descrizione accurata delle autorizzazioni richieste
+
+---
+
+**Data di Entrata in Vigore:** 10 settembre 2026
+**Applicabile a:** Calculator Leankar v0.11.1+

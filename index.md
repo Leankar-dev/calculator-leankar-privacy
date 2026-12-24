@@ -65,8 +65,10 @@ When ads are displayed on Android, Unity LevelPlay and its ad network (Unity Ads
 * General location information (country or region level, derived from IP)
 * Ad interaction data (impressions, clicks)
 * Diagnostic and performance data
+* App usage data, such as usage time
+* Identifiers assigned by Unity, such as an installation or user identifier (the app has no accounts and does not create one)
 
-This data is collected and processed by Unity Technologies in accordance with [Unity's Privacy Policy](https://unity.com/legal/game-player-privacy-policy). Calculator Leankar has no access to or control over the data Unity collects.
+Unity uses this data for advertising, analytics, and fraud prevention and security, and may share it with third parties. This data is collected and processed by Unity Technologies in accordance with [Unity's Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy). Calculator Leankar has no access to or control over the data Unity collects.
 
 ---
 
@@ -132,7 +134,12 @@ Users may delete locally stored data at any time by:
 * Clearing app data via device system settings
 * Uninstalling the application, which removes all local data from the device (a copy in your Google account backup, if any, may be restored on reinstall and is managed in your Google account)
 
-Note: Ad-related data collected by Unity LevelPlay is subject to Unity's own data retention and deletion policies, and only applies to the Android version of the app.
+**Ad-related data (Android only).** We do not have access to the data collected by Unity, so requests must be made directly to Unity:
+
+* Tap the **Data Privacy** icon on the ad, when available, to view the data linked to your device, opt out of further collection, and request deletion
+* Or write to [DPO@unity3d.com](mailto:DPO@unity3d.com), stating which data you want deleted. Unity may ask for the identifier the request refers to, such as your Android Advertising ID
+
+To stop new collection, turn off ads in **Settings → Ads → Show ads** and restart the app. According to Unity's policy, some data may be kept after the request, such as IP addresses in security logs and identifiers used for fraud prevention, the latter for up to 24 months.
 
 ---
 
@@ -170,7 +177,7 @@ Calculator Leankar integrates the following third-party service:
 * **Purpose:** Display banner advertisements within the Android version of the app
 * **Provider:** Unity Technologies (formerly ironSource)
 * **Data collected:** As described in "Data Collected by Third-Party Services" above
-* **Privacy Policy:** [https://unity.com/legal/game-player-privacy-policy](https://unity.com/legal/game-player-privacy-policy)
+* **Privacy Policy:** [https://unity.com/legal/game-player-and-app-user-privacy-policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
 * **Opt-out:** You can decline ads in the in-app consent dialog (no ads or ad-related data collection will occur), and you can reset or limit your Android Advertising ID in your device settings (Google Settings → Ads)
 
 No other third-party analytics, crash reporting, social media, or authentication services are used.
@@ -218,7 +225,7 @@ Under GDPR and LGPD, you have the right to:
 * **Withdraw consent** for ads at any time in the app, under Settings → Ads → Show ads
 * **Stop using** the application freely
 
-For data collected by Unity LevelPlay, exercise your rights directly through Unity's tools referenced in their [Privacy Policy](https://unity.com/legal/game-player-privacy-policy).
+For data collected by Unity LevelPlay, exercise your rights directly with Unity, as explained in "Data Deletion" and in [Unity's Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy).
 
 ---
 
@@ -329,8 +336,10 @@ Quando anúncios são exibidos no Android, o Unity LevelPlay e sua rede de anún
 * Informações gerais de localização (nível de país ou região, derivadas do IP)
 * Dados de interação com anúncios (impressões, cliques)
 * Dados de diagnóstico e desempenho
+* Dados de uso do app, como o tempo de uso
+* Identificadores atribuídos pela Unity, como um identificador de instalação ou de usuário (o app não tem contas nem cria um)
 
-Esses dados são coletados e processados pela Unity Technologies de acordo com a [Política de Privacidade da Unity](https://unity.com/legal/game-player-privacy-policy). O Calculator Leankar não tem acesso nem controle sobre os dados coletados pela Unity.
+A Unity usa esses dados para publicidade, análise, e prevenção de fraudes e segurança, e pode compartilhá-los com terceiros. Esses dados são coletados e processados pela Unity Technologies de acordo com a [Política de Privacidade da Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy). O Calculator Leankar não tem acesso nem controle sobre os dados coletados pela Unity.
 
 ---
 
@@ -396,7 +405,12 @@ Os usuários podem excluir os dados armazenados localmente a qualquer momento:
 * Limpando os dados do app nas configurações do sistema do dispositivo
 * Desinstalando o aplicativo, o que remove todos os dados locais do dispositivo (uma cópia no backup da sua conta Google, se houver, pode ser restaurada ao reinstalar e é gerenciada na sua conta Google)
 
-Observação: os dados relacionados a anúncios coletados pelo Unity LevelPlay estão sujeitos às próprias políticas de retenção e exclusão da Unity, e se aplicam somente à versão Android do app.
+**Dados relacionados a anúncios (somente Android).** Não temos acesso aos dados coletados pela Unity, por isso o pedido deve ser feito diretamente a ela:
+
+* Toque no ícone **Data Privacy** do anúncio, quando disponível, para ver os dados ligados ao seu dispositivo, recusar novas coletas e pedir a exclusão
+* Ou escreva para [DPO@unity3d.com](mailto:DPO@unity3d.com), informando quais dados deseja excluir. A Unity pode pedir o identificador a que o pedido se refere, como o seu Android Advertising ID
+
+Para interromper novas coletas, desative os anúncios em **Configurações → Anúncios → Exibir anúncios** e reinicie o app. Segundo a política da Unity, alguns dados podem ser mantidos depois do pedido, como endereços IP em registros de segurança e identificadores usados na prevenção de fraudes, estes por até 24 meses.
 
 ---
 
@@ -434,7 +448,7 @@ O Calculator Leankar integra o seguinte serviço de terceiros:
 * **Finalidade:** Exibir anúncios em banner dentro da versão Android do app
 * **Fornecedor:** Unity Technologies (anteriormente ironSource)
 * **Dados coletados:** Conforme descrito em "Dados Coletados por Serviços de Terceiros"
-* **Política de Privacidade:** [https://unity.com/legal/game-player-privacy-policy](https://unity.com/legal/game-player-privacy-policy)
+* **Política de Privacidade:** [https://unity.com/legal/game-player-and-app-user-privacy-policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
 * **Como cancelar:** Você pode recusar anúncios no diálogo de consentimento dentro do app (nenhum anúncio ou coleta de dados relacionada ocorrerá), e pode redefinir ou limitar seu Android Advertising ID nas configurações do dispositivo (Configurações do Google → Anúncios)
 
 Nenhum outro serviço de análise, relatório de erros, redes sociais ou autenticação de terceiros é utilizado.
@@ -482,7 +496,7 @@ Sob a LGPD e o GDPR, você tem o direito de:
 * **Revogar o consentimento** para anúncios a qualquer momento no app, em Configurações → Anúncios → Exibir anúncios
 * **Parar de usar** o aplicativo livremente
 
-Para dados coletados pelo Unity LevelPlay, exerça seus direitos diretamente pelos canais indicados na [Política de Privacidade da Unity](https://unity.com/legal/game-player-privacy-policy).
+Para dados coletados pelo Unity LevelPlay, exerça seus direitos diretamente com a Unity, como explicado em "Exclusão de Dados" e na [Política de Privacidade da Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy).
 
 ---
 
@@ -593,8 +607,10 @@ Cuando se muestran anuncios en Android, Unity LevelPlay y su red de anuncios (Un
 * Información general de ubicación (a nivel de país o región, derivada de la IP)
 * Datos de interacción con anuncios (impresiones, clics)
 * Datos de diagnóstico y rendimiento
+* Datos de uso de la app, como el tiempo de uso
+* Identificadores asignados por Unity, como un identificador de instalación o de usuario (la app no tiene cuentas ni crea uno)
 
-Estos datos son recopilados y procesados por Unity Technologies de acuerdo con la [Política de Privacidad de Unity](https://unity.com/legal/game-player-privacy-policy). Calculator Leankar no tiene acceso ni control sobre los datos que recopila Unity.
+Unity usa estos datos para publicidad, análisis, y prevención de fraudes y seguridad, y puede compartirlos con terceros. Estos datos son recopilados y procesados por Unity Technologies de acuerdo con la [Política de Privacidad de Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy). Calculator Leankar no tiene acceso ni control sobre los datos que recopila Unity.
 
 ---
 
@@ -660,7 +676,12 @@ Los usuarios pueden eliminar los datos almacenados localmente en cualquier momen
 * Borrando los datos de la app en la configuración del sistema del dispositivo
 * Desinstalando la aplicación, lo que elimina todos los datos locales del dispositivo (una copia en la copia de seguridad de su cuenta de Google, si existe, puede restaurarse al reinstalar y se gestiona en su cuenta de Google)
 
-Nota: los datos relacionados con anuncios recopilados por Unity LevelPlay están sujetos a las propias políticas de retención y eliminación de Unity, y se aplican solo a la versión Android de la app.
+**Datos relacionados con anuncios (solo Android).** No tenemos acceso a los datos que recopila Unity, por lo que la solicitud debe hacerse directamente a Unity:
+
+* Toque el icono **Data Privacy** del anuncio, cuando esté disponible, para ver los datos vinculados a su dispositivo, rechazar nuevas recopilaciones y solicitar la eliminación
+* O escriba a [DPO@unity3d.com](mailto:DPO@unity3d.com), indicando qué datos desea eliminar. Unity puede pedirle el identificador al que se refiere la solicitud, como su Android Advertising ID
+
+Para detener nuevas recopilaciones, desactive los anuncios en **Configuración → Anuncios → Mostrar anuncios** y reinicie la app. Según la política de Unity, algunos datos pueden conservarse después de la solicitud, como direcciones IP en registros de seguridad e identificadores usados para prevenir fraudes, estos últimos hasta 24 meses.
 
 ---
 
@@ -698,7 +719,7 @@ Calculator Leankar integra el siguiente servicio de terceros:
 * **Finalidad:** Mostrar anuncios en banner dentro de la versión Android de la app
 * **Proveedor:** Unity Technologies (anteriormente ironSource)
 * **Datos recopilados:** Según lo descrito en "Datos Recopilados por Servicios de Terceros"
-* **Política de Privacidad:** [https://unity.com/legal/game-player-privacy-policy](https://unity.com/legal/game-player-privacy-policy)
+* **Política de Privacidad:** [https://unity.com/legal/game-player-and-app-user-privacy-policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
 * **Cómo optar por no participar:** Puede rechazar los anuncios en el diálogo de consentimiento dentro de la app (no ocurrirá ninguna recopilación de datos relacionada con anuncios), y puede restablecer o limitar su Android Advertising ID en la configuración de su dispositivo (Configuración de Google → Anuncios)
 
 No se utiliza ningún otro servicio de análisis, reporte de fallos, redes sociales o autenticación de terceros.
@@ -746,7 +767,7 @@ Conforme al GDPR y la LGPD, usted tiene derecho a:
 * **Revocar el consentimiento** de anuncios en cualquier momento en la app, en Configuración → Anuncios → Mostrar anuncios
 * **Dejar de usar** la aplicación libremente
 
-Para los datos recopilados por Unity LevelPlay, ejerza sus derechos directamente a través de los canales indicados en la [Política de Privacidad de Unity](https://unity.com/legal/game-player-privacy-policy).
+Para los datos recopilados por Unity LevelPlay, ejerza sus derechos directamente ante Unity, como se explica en "Eliminación de Datos" y en la [Política de Privacidad de Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy).
 
 ---
 
@@ -857,8 +878,10 @@ Lorsque des publicités sont affichées sur Android, Unity LevelPlay et son rés
 * Informations générales de localisation (au niveau du pays ou de la région, dérivées de l'IP)
 * Données d'interaction publicitaire (impressions, clics)
 * Données de diagnostic et de performance
+* Données d'utilisation de l'application, comme le temps d'utilisation
+* Identifiants attribués par Unity, comme un identifiant d'installation ou d'utilisateur (l'application n'a pas de comptes et n'en crée pas)
 
-Ces données sont collectées et traitées par Unity Technologies conformément à la [Politique de Confidentialité de Unity](https://unity.com/legal/game-player-privacy-policy). Calculator Leankar n'a ni accès ni contrôle sur les données collectées par Unity.
+Unity utilise ces données à des fins de publicité, d'analyse, de prévention des fraudes et de sécurité, et peut les partager avec des tiers. Ces données sont collectées et traitées par Unity Technologies conformément à la [Politique de Confidentialité de Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy). Calculator Leankar n'a ni accès ni contrôle sur les données collectées par Unity.
 
 ---
 
@@ -924,7 +947,12 @@ Les utilisateurs peuvent supprimer les données stockées localement à tout mom
 * En effaçant les données de l'application via les paramètres du système de l'appareil
 * En désinstallant l'application, ce qui supprime toutes les données locales de l'appareil (une copie dans la sauvegarde de votre compte Google, le cas échéant, peut être restaurée lors d'une réinstallation et se gère dans votre compte Google)
 
-Remarque : les données publicitaires collectées par Unity LevelPlay sont soumises aux propres politiques de conservation et de suppression de Unity, et ne s'appliquent qu'à la version Android de l'application.
+**Données publicitaires (Android uniquement).** Nous n'avons pas accès aux données collectées par Unity ; la demande doit donc lui être adressée directement :
+
+* Touchez l'icône **Data Privacy** de la publicité, lorsqu'elle est disponible, pour voir les données liées à votre appareil, refuser toute nouvelle collecte et demander la suppression
+* Ou écrivez à [DPO@unity3d.com](mailto:DPO@unity3d.com), en précisant les données à supprimer. Unity peut demander l'identifiant concerné par la demande, comme votre Android Advertising ID
+
+Pour arrêter toute nouvelle collecte, désactivez les publicités dans **Paramètres → Publicités → Afficher les publicités** et redémarrez l'application. Selon la politique de Unity, certaines données peuvent être conservées après la demande, comme les adresses IP dans les journaux de sécurité et les identifiants utilisés pour prévenir les fraudes, ces derniers jusqu'à 24 mois.
 
 ---
 
@@ -962,7 +990,7 @@ Calculator Leankar intègre le service tiers suivant :
 * **Finalité :** Afficher des bannières publicitaires dans la version Android de l'application
 * **Fournisseur :** Unity Technologies (anciennement ironSource)
 * **Données collectées :** Comme décrit dans « Données Collectées par des Services Tiers »
-* **Politique de Confidentialité :** [https://unity.com/legal/game-player-privacy-policy](https://unity.com/legal/game-player-privacy-policy)
+* **Politique de Confidentialité :** [https://unity.com/legal/game-player-and-app-user-privacy-policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
 * **Désactivation :** Vous pouvez refuser les publicités dans la boîte de dialogue de consentement de l'application (aucune publicité ni collecte de données associée n'aura alors lieu), et vous pouvez réinitialiser ou limiter votre Android Advertising ID dans les paramètres de votre appareil (Paramètres Google → Publicités)
 
 Aucun autre service tiers d'analyse, de rapport de plantage, de réseau social ou d'authentification n'est utilisé.
@@ -1010,7 +1038,7 @@ En vertu du RGPD et de la LGPD, vous avez le droit de :
 * **Retirer votre consentement** aux publicités à tout moment dans l'application, sous Paramètres → Publicités → Afficher les publicités
 * **Cesser d'utiliser** l'application librement
 
-Pour les données collectées par Unity LevelPlay, exercez vos droits directement via les moyens indiqués dans la [Politique de Confidentialité de Unity](https://unity.com/legal/game-player-privacy-policy).
+Pour les données collectées par Unity LevelPlay, exercez vos droits directement auprès de Unity, comme expliqué dans « Suppression des Données » et dans la [Politique de Confidentialité de Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy).
 
 ---
 
@@ -1121,8 +1149,10 @@ Quando gli annunci vengono mostrati su Android, Unity LevelPlay e la sua rete pu
 * Informazioni generali sulla posizione (a livello di paese o regione, derivate dall'IP)
 * Dati di interazione con gli annunci (impressioni, clic)
 * Dati diagnostici e sulle prestazioni
+* Dati di utilizzo dell'app, come il tempo di utilizzo
+* Identificatori assegnati da Unity, come un identificatore di installazione o utente (l'app non ha account e non ne crea)
 
-Questi dati sono raccolti ed elaborati da Unity Technologies in conformità con la [Informativa sulla Privacy di Unity](https://unity.com/legal/game-player-privacy-policy). Calculator Leankar non ha accesso né controllo sui dati raccolti da Unity.
+Unity usa questi dati per pubblicità, analisi, prevenzione delle frodi e sicurezza, e può condividerli con terze parti. Questi dati sono raccolti ed elaborati da Unity Technologies in conformità con la [Informativa sulla Privacy di Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy). Calculator Leankar non ha accesso né controllo sui dati raccolti da Unity.
 
 ---
 
@@ -1188,7 +1218,12 @@ Gli utenti possono cancellare i dati memorizzati localmente in qualsiasi momento
 * Cancellando i dati dell'app tramite le impostazioni di sistema del dispositivo
 * Disinstallando l'applicazione, il che rimuove tutti i dati locali dal dispositivo (un'eventuale copia nel backup del tuo account Google può essere ripristinata alla reinstallazione e si gestisce nel tuo account Google)
 
-Nota: i dati relativi agli annunci raccolti da Unity LevelPlay sono soggetti alle politiche di conservazione ed eliminazione di Unity e si applicano solo alla versione Android dell'app.
+**Dati relativi agli annunci (solo Android).** Non abbiamo accesso ai dati raccolti da Unity, quindi la richiesta va inviata direttamente a Unity:
+
+* Tocca l'icona **Data Privacy** dell'annuncio, quando disponibile, per vedere i dati collegati al tuo dispositivo, rifiutare nuove raccolte e chiedere la cancellazione
+* Oppure scrivi a [DPO@unity3d.com](mailto:DPO@unity3d.com), indicando quali dati vuoi cancellare. Unity può chiedere l'identificatore a cui si riferisce la richiesta, come il tuo Android Advertising ID
+
+Per interrompere nuove raccolte, disattiva gli annunci in **Impostazioni → Annunci → Mostra annunci** e riavvia l'app. Secondo l'informativa di Unity, alcuni dati possono essere conservati dopo la richiesta, come gli indirizzi IP nei registri di sicurezza e gli identificatori usati per prevenire le frodi, questi ultimi fino a 24 mesi.
 
 ---
 
@@ -1226,7 +1261,7 @@ Calculator Leankar integra il seguente servizio di terze parti:
 * **Finalità:** Mostrare annunci banner all'interno della versione Android dell'app
 * **Fornitore:** Unity Technologies (precedentemente ironSource)
 * **Dati raccolti:** Come descritto in "Dati Raccolti da Servizi di Terze Parti"
-* **Informativa sulla Privacy:** [https://unity.com/legal/game-player-privacy-policy](https://unity.com/legal/game-player-privacy-policy)
+* **Informativa sulla Privacy:** [https://unity.com/legal/game-player-and-app-user-privacy-policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
 * **Opt-out:** Puoi rifiutare gli annunci nella finestra di dialogo di consenso in-app (non avverrà alcun annuncio né raccolta di dati correlata), e puoi reimpostare o limitare il tuo Android Advertising ID nelle impostazioni del tuo dispositivo (Impostazioni Google → Annunci)
 
 Non viene utilizzato alcun altro servizio di analisi, segnalazione crash, social media o autenticazione di terze parti.
@@ -1274,7 +1309,7 @@ Ai sensi del GDPR e della LGPD, hai il diritto di:
 * **Revocare il consenso** per gli annunci in qualsiasi momento nell'app, in Impostazioni → Annunci → Mostra annunci
 * **Smettere di utilizzare** l'applicazione liberamente
 
-Per i dati raccolti da Unity LevelPlay, esercita i tuoi diritti direttamente tramite gli strumenti indicati nella [Informativa sulla Privacy di Unity](https://unity.com/legal/game-player-privacy-policy).
+Per i dati raccolti da Unity LevelPlay, esercita i tuoi diritti direttamente presso Unity, come spiegato in "Cancellazione dei Dati" e nella [Informativa sulla Privacy di Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy).
 
 ---
 

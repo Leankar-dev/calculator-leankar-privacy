@@ -1,6 +1,6 @@
 # Privacy Policy – Calculator Leankar
 
-**Last Updated:** Sep 10, 2026.
+**Last Updated:** Dec 24, 2026.
 
 ---
 
@@ -36,11 +36,11 @@ The application stores **only limited data locally on your device** using Shared
 * **Theme Preference:** Light, dark, or system-default theme selection.
 * **Language Preference:** Selected display language (Portuguese, English, Spanish, Italian, or French).
 * **Ad Consent Status:** Whether you have granted or denied consent for ads, as required by GDPR and LGPD.
-* **Last Installed App Version:** The build number of the app, used internally to detect a fresh install or update (for example, to apply the default theme after an update). This value never leaves your device.
+* **Last Installed App Version (versions before 0.12.0 only):** Older versions stored the app's build number to detect an update. The current version no longer records or reads this value, which may remain on devices updated from an older version until the app's data is cleared.
 
 This locally stored data:
 
-* Remains exclusively on the user's device
+* Is stored on the user's device; if Android's system backup is turned on, it may also be included in the backup kept in your own Google account, which we cannot access
 * Is not transmitted to our servers
 * Is not shared with third parties by us
 * Is fully controlled by the user
@@ -77,7 +77,7 @@ To comply with GDPR and LGPD, Calculator Leankar presents an **in-app consent di
 * On first launch, a dialog asks whether you accept or decline ads.
 * If you **accept**, the Unity LevelPlay SDK is initialized and banner ads may be displayed. Your choice is also forwarded to Unity LevelPlay as a GDPR consent signal for the Unity Ads network.
 * If you **decline**, the advertising SDK is **not initialized** and **no ads are shown** at all — there is no fallback to non-personalized ads.
-* Your consent choice is stored locally on your device (as a simple accepted/declined flag) and applied again automatically on every app start. It can be changed by clearing the app's local data, which triggers the consent dialog again on the next launch.
+* Your consent choice is stored locally on your device (as a simple accepted/declined flag) and applied again automatically on every app start. You can change it at any time in **Settings → Ads → Show ads**. If you turn it off, the banner stops being displayed and the advertising SDK is not initialized the next time the app starts.
 * This entire flow applies only to the Android version of the app, the only platform where ads currently exist.
 
 ---
@@ -114,7 +114,7 @@ We do not:
 
 ### Storage
 
-All app data is stored locally on the user's device. Calculator Leankar does not use cloud storage, remote databases, or servers of its own.
+All app data is stored locally on the user's device. Calculator Leankar does not use cloud storage, remote databases, or servers of its own. Android's system backup, managed by you in the device settings, may keep a copy of this data in your Google account.
 
 ### Security Measures
 
@@ -130,7 +130,7 @@ Users may delete locally stored data at any time by:
 
 * Using the **Clear History** feature within the app
 * Clearing app data via device system settings
-* Uninstalling the application, which removes all local data automatically
+* Uninstalling the application, which removes all local data from the device (a copy in your Google account backup, if any, may be restored on reinstall and is managed in your Google account)
 
 Note: Ad-related data collected by Unity LevelPlay is subject to Unity's own data retention and deletion policies, and only applies to the Android version of the app.
 
@@ -144,6 +144,11 @@ Calculator Leankar requests only the permissions required for its functionality.
 |---|---|
 | `INTERNET` | Required by Unity LevelPlay to load and display banner advertisements |
 | `com.google.android.gms.permission.AD_ID` | Allows access to the Android Advertising ID, used by Unity LevelPlay for ad delivery and measurement |
+| `ACCESS_NETWORK_STATE` | Added by the advertising SDK to check whether a connection is available |
+| `ACCESS_ADSERVICES_TOPICS`, `ACCESS_ADSERVICES_ATTRIBUTION` | Added by the advertising SDK for Android's ad privacy interfaces (Topics and Attribution) |
+| `WAKE_LOCK`, `RECEIVE_BOOT_COMPLETED`, `FOREGROUND_SERVICE` | Added by a support library of the advertising SDK (Android WorkManager) to run its background tasks |
+
+None of these permissions displays an authorization request on the device.
 
 The application does **not** request access to:
 
@@ -210,7 +215,7 @@ Under GDPR and LGPD, you have the right to:
 
 * **Access** the locally stored data within the app
 * **Delete** locally stored data at any time (see "Data Deletion" above)
-* **Withdraw consent** for ads at any time by clearing the app's local data, which re-triggers the consent dialog
+* **Withdraw consent** for ads at any time in the app, under Settings → Ads → Show ads
 * **Stop using** the application freely
 
 For data collected by Unity LevelPlay, exercise your rights directly through Unity's tools referenced in their [Privacy Policy](https://unity.com/legal/game-player-privacy-policy).
@@ -250,8 +255,8 @@ This Privacy Policy is designed to comply with Google Play Store requirements, i
 
 ---
 
-**Effective Date:** Sep 10, 2026
-**Applicable to:** Calculator Leankar v0.11.1+
+**Effective Date:** Dec 24, 2026
+**Applicable to:** Calculator Leankar v0.13.0+
 
 ---
 
@@ -259,7 +264,7 @@ This Privacy Policy is designed to comply with Google Play Store requirements, i
 
 # Política de Privacidade – Calculator Leankar
 
-**Última Atualização:** 10 de setembro de 2026
+**Última Atualização:** 24 de dezembro de 2026
 
 ---
 
@@ -295,11 +300,11 @@ O aplicativo armazena **apenas dados limitados localmente no seu dispositivo** u
 * **Preferência de Tema:** Seleção de tema claro, escuro ou padrão do sistema.
 * **Preferência de Idioma:** Idioma de exibição selecionado (Português, Inglês, Espanhol, Italiano ou Francês).
 * **Status de Consentimento de Anúncios:** Se você concedeu ou recusou o consentimento para anúncios, conforme exigido pela LGPD e GDPR.
-* **Última Versão Instalada do App:** O número de build do app, usado internamente para detectar uma instalação nova ou uma atualização (por exemplo, para aplicar o tema padrão após uma atualização). Esse valor nunca sai do seu dispositivo.
+* **Última Versão Instalada do App (somente versões anteriores à 0.12.0):** Versões antigas guardavam o número de build do app para detectar uma atualização. A versão atual não grava nem lê mais esse valor, que pode permanecer em dispositivos atualizados a partir de uma versão antiga até que os dados do app sejam limpos.
 
 Esses dados armazenados localmente:
 
-* Permanecem exclusivamente no dispositivo do usuário
+* Ficam armazenados no dispositivo do usuário; se o backup do sistema Android estiver ativado, também podem ser incluídos no backup da sua própria conta Google, ao qual não temos acesso
 * Não são transmitidos para nossos servidores
 * Não são compartilhados com terceiros por nós
 * Estão totalmente sob controle do usuário
@@ -336,7 +341,7 @@ Para cumprir a LGPD e o GDPR, o Calculator Leankar apresenta um **diálogo de co
 * Na primeira execução, um diálogo pergunta se você aceita ou recusa anúncios.
 * Se você **aceitar**, o SDK do Unity LevelPlay é inicializado e anúncios em banner podem ser exibidos. Sua escolha também é enviada ao Unity LevelPlay como um sinal de consentimento GDPR para a rede Unity Ads.
 * Se você **recusar**, o SDK de publicidade **não é inicializado** e **nenhum anúncio é exibido** — não há anúncios não personalizados como alternativa.
-* Sua escolha de consentimento é armazenada localmente no seu dispositivo (como uma simples marcação de aceito/recusado) e reaplicada automaticamente a cada abertura do app. Ela pode ser alterada limpando os dados locais do app, o que faz o diálogo de consentimento ser exibido novamente na próxima abertura.
+* Sua escolha de consentimento é armazenada localmente no seu dispositivo (como uma simples marcação de aceito/recusado) e reaplicada automaticamente a cada abertura do app. Você pode alterá-la a qualquer momento em **Configurações → Anúncios → Exibir anúncios**. Se você desativar, o banner deixa de ser exibido e o SDK de publicidade não é inicializado na próxima abertura do app.
 * Todo esse fluxo se aplica apenas à versão Android do app, única plataforma onde há anúncios atualmente.
 
 ---
@@ -373,7 +378,7 @@ Nós não:
 
 ### Armazenamento
 
-Todos os dados do app são armazenados localmente no dispositivo do usuário. O Calculator Leankar não utiliza armazenamento em nuvem, bancos de dados remotos ou servidores próprios.
+Todos os dados do app são armazenados localmente no dispositivo do usuário. O Calculator Leankar não utiliza armazenamento em nuvem, bancos de dados remotos ou servidores próprios. O backup do sistema Android, gerenciado por você nas configurações do dispositivo, pode manter uma cópia desses dados na sua conta Google.
 
 ### Medidas de Segurança
 
@@ -389,7 +394,7 @@ Os usuários podem excluir os dados armazenados localmente a qualquer momento:
 
 * Usando o recurso **Limpar Histórico** dentro do app
 * Limpando os dados do app nas configurações do sistema do dispositivo
-* Desinstalando o aplicativo, o que remove automaticamente todos os dados locais
+* Desinstalando o aplicativo, o que remove todos os dados locais do dispositivo (uma cópia no backup da sua conta Google, se houver, pode ser restaurada ao reinstalar e é gerenciada na sua conta Google)
 
 Observação: os dados relacionados a anúncios coletados pelo Unity LevelPlay estão sujeitos às próprias políticas de retenção e exclusão da Unity, e se aplicam somente à versão Android do app.
 
@@ -403,6 +408,11 @@ O Calculator Leankar solicita apenas as permissões necessárias para seu funcio
 |---|---|
 | `INTERNET` | Necessária pelo Unity LevelPlay para carregar e exibir anúncios em banner |
 | `com.google.android.gms.permission.AD_ID` | Permite acesso ao Android Advertising ID, usado pelo Unity LevelPlay para entrega e mensuração de anúncios |
+| `ACCESS_NETWORK_STATE` | Adicionada pelo SDK de publicidade para verificar se há conexão disponível |
+| `ACCESS_ADSERVICES_TOPICS`, `ACCESS_ADSERVICES_ATTRIBUTION` | Adicionadas pelo SDK de publicidade para as interfaces de privacidade de anúncios do Android (Topics e Attribution) |
+| `WAKE_LOCK`, `RECEIVE_BOOT_COMPLETED`, `FOREGROUND_SERVICE` | Adicionadas por uma biblioteca de apoio do SDK de publicidade (Android WorkManager) para executar suas tarefas em segundo plano |
+
+Nenhuma dessas permissões exibe um pedido de autorização no dispositivo.
 
 O aplicativo **não** solicita acesso a:
 
@@ -469,7 +479,7 @@ Sob a LGPD e o GDPR, você tem o direito de:
 
 * **Acessar** os dados armazenados localmente no app
 * **Excluir** os dados armazenados localmente a qualquer momento (veja "Exclusão de Dados")
-* **Revogar o consentimento** para anúncios a qualquer momento, limpando os dados locais do app, o que reexibe o diálogo de consentimento
+* **Revogar o consentimento** para anúncios a qualquer momento no app, em Configurações → Anúncios → Exibir anúncios
 * **Parar de usar** o aplicativo livremente
 
 Para dados coletados pelo Unity LevelPlay, exerça seus direitos diretamente pelos canais indicados na [Política de Privacidade da Unity](https://unity.com/legal/game-player-privacy-policy).
@@ -509,8 +519,8 @@ Esta Política de Privacidade foi elaborada para cumprir os requisitos da Google
 
 ---
 
-**Data de Vigência:** 10 de setembro de 2026
-**Aplicável a:** Calculator Leankar v0.11.1+
+**Data de Vigência:** 24 de dezembro de 2026
+**Aplicável a:** Calculator Leankar v0.13.0+
 
 ---
 
@@ -518,7 +528,7 @@ Esta Política de Privacidade foi elaborada para cumprir os requisitos da Google
 
 # Política de Privacidad – Calculator Leankar
 
-**Última Actualización:** 10 de septiembre de 2026
+**Última Actualización:** 24 de diciembre de 2026
 
 ---
 
@@ -554,11 +564,11 @@ La aplicación almacena **solo datos limitados de forma local en su dispositivo*
 * **Preferencia de Tema:** Selección de tema claro, oscuro o predeterminado del sistema.
 * **Preferencia de Idioma:** Idioma de visualización seleccionado (portugués, inglés, español, italiano o francés).
 * **Estado de Consentimiento de Anuncios:** Si usted ha otorgado o denegado el consentimiento para anuncios, según lo exigido por el GDPR y la LGPD.
-* **Última Versión Instalada de la App:** El número de compilación (build) de la app, usado internamente para detectar una instalación nueva o una actualización (por ejemplo, para aplicar el tema predeterminado tras una actualización). Este valor nunca sale de su dispositivo.
+* **Última Versión Instalada de la App (solo versiones anteriores a la 0.12.0):** Las versiones antiguas guardaban el número de compilación (build) de la app para detectar una actualización. La versión actual ya no registra ni lee este valor, que puede permanecer en dispositivos actualizados desde una versión antigua hasta que se borren los datos de la app.
 
 Estos datos almacenados localmente:
 
-* Permanecen exclusivamente en el dispositivo del usuario
+* Se almacenan en el dispositivo del usuario; si la copia de seguridad del sistema Android está activada, también pueden incluirse en la copia de su propia cuenta de Google, a la que no tenemos acceso
 * No se transmiten a nuestros servidores
 * No los compartimos con terceros
 * Están totalmente bajo el control del usuario
@@ -595,7 +605,7 @@ Para cumplir con el GDPR y la LGPD, Calculator Leankar presenta un **diálogo de
 * En el primer inicio, un diálogo pregunta si usted acepta o rechaza los anuncios.
 * Si **acepta**, se inicializa el SDK de Unity LevelPlay y pueden mostrarse anuncios en banner. Su elección también se envía a Unity LevelPlay como señal de consentimiento GDPR para la red Unity Ads.
 * Si **rechaza**, el SDK de publicidad **no se inicializa** y **no se muestra ningún anuncio** — no existe una alternativa de anuncios no personalizados.
-* Su elección de consentimiento se almacena localmente en su dispositivo (como una simple marca de aceptado/rechazado) y se vuelve a aplicar automáticamente en cada inicio de la app. Puede cambiarse borrando los datos locales de la app, lo que hace que el diálogo de consentimiento se muestre nuevamente en el próximo inicio.
+* Su elección de consentimiento se almacena localmente en su dispositivo (como una simple marca de aceptado/rechazado) y se vuelve a aplicar automáticamente en cada inicio de la app. Puede cambiarla en cualquier momento en **Configuración → Anuncios → Mostrar anuncios**. Si la desactiva, el banner deja de mostrarse y el SDK de publicidad no se inicializa en el próximo inicio de la app.
 * Todo este flujo se aplica únicamente a la versión Android de la app, la única plataforma donde existen anuncios actualmente.
 
 ---
@@ -632,7 +642,7 @@ Nosotros no:
 
 ### Almacenamiento
 
-Todos los datos de la app se almacenan localmente en el dispositivo del usuario. Calculator Leankar no utiliza almacenamiento en la nube, bases de datos remotas ni servidores propios.
+Todos los datos de la app se almacenan localmente en el dispositivo del usuario. Calculator Leankar no utiliza almacenamiento en la nube, bases de datos remotas ni servidores propios. La copia de seguridad del sistema Android, que usted gestiona en la configuración del dispositivo, puede conservar una copia de estos datos en su cuenta de Google.
 
 ### Medidas de Seguridad
 
@@ -648,7 +658,7 @@ Los usuarios pueden eliminar los datos almacenados localmente en cualquier momen
 
 * Usando la función **Borrar Historial** dentro de la app
 * Borrando los datos de la app en la configuración del sistema del dispositivo
-* Desinstalando la aplicación, lo que elimina automáticamente todos los datos locales
+* Desinstalando la aplicación, lo que elimina todos los datos locales del dispositivo (una copia en la copia de seguridad de su cuenta de Google, si existe, puede restaurarse al reinstalar y se gestiona en su cuenta de Google)
 
 Nota: los datos relacionados con anuncios recopilados por Unity LevelPlay están sujetos a las propias políticas de retención y eliminación de Unity, y se aplican solo a la versión Android de la app.
 
@@ -662,6 +672,11 @@ Calculator Leankar solicita solo los permisos necesarios para su funcionamiento.
 |---|---|
 | `INTERNET` | Necesario para que Unity LevelPlay cargue y muestre anuncios en banner |
 | `com.google.android.gms.permission.AD_ID` | Permite el acceso al Android Advertising ID, usado por Unity LevelPlay para la entrega y medición de anuncios |
+| `ACCESS_NETWORK_STATE` | Añadido por el SDK de publicidad para comprobar si hay conexión disponible |
+| `ACCESS_ADSERVICES_TOPICS`, `ACCESS_ADSERVICES_ATTRIBUTION` | Añadidos por el SDK de publicidad para las interfaces de privacidad de anuncios de Android (Topics y Attribution) |
+| `WAKE_LOCK`, `RECEIVE_BOOT_COMPLETED`, `FOREGROUND_SERVICE` | Añadidos por una biblioteca de apoyo del SDK de publicidad (Android WorkManager) para ejecutar sus tareas en segundo plano |
+
+Ninguno de estos permisos muestra una solicitud de autorización en el dispositivo.
 
 La aplicación **no** solicita acceso a:
 
@@ -728,7 +743,7 @@ Conforme al GDPR y la LGPD, usted tiene derecho a:
 
 * **Acceder** a los datos almacenados localmente en la app
 * **Eliminar** los datos almacenados localmente en cualquier momento (vea "Eliminación de Datos")
-* **Revocar el consentimiento** de anuncios en cualquier momento, borrando los datos locales de la app, lo que vuelve a mostrar el diálogo de consentimiento
+* **Revocar el consentimiento** de anuncios en cualquier momento en la app, en Configuración → Anuncios → Mostrar anuncios
 * **Dejar de usar** la aplicación libremente
 
 Para los datos recopilados por Unity LevelPlay, ejerza sus derechos directamente a través de los canales indicados en la [Política de Privacidad de Unity](https://unity.com/legal/game-player-privacy-policy).
@@ -768,8 +783,8 @@ Esta Política de Privacidad está diseñada para cumplir con los requisitos de 
 
 ---
 
-**Fecha de Vigencia:** 10 de septiembre de 2026
-**Aplicable a:** Calculator Leankar v0.11.1+
+**Fecha de Vigencia:** 24 de diciembre de 2026
+**Aplicable a:** Calculator Leankar v0.13.0+
 
 ---
 
@@ -777,7 +792,7 @@ Esta Política de Privacidad está diseñada para cumplir con los requisitos de 
 
 # Politique de Confidentialité – Calculator Leankar
 
-**Dernière Mise à Jour :** 10 septembre 2026
+**Dernière Mise à Jour :** 24 décembre 2026
 
 ---
 
@@ -813,11 +828,11 @@ L'application stocke **uniquement des données limitées localement sur votre ap
 * **Préférence de Thème :** Sélection du thème clair, sombre ou par défaut du système.
 * **Préférence de Langue :** Langue d'affichage sélectionnée (portugais, anglais, espagnol, italien ou français).
 * **Statut de Consentement Publicitaire :** Si vous avez accordé ou refusé votre consentement pour les publicités, comme l'exigent le RGPD et la LGPD.
-* **Dernière Version Installée de l'Application :** Le numéro de build de l'application, utilisé en interne pour détecter une nouvelle installation ou une mise à jour (par exemple, pour appliquer le thème par défaut après une mise à jour). Cette valeur ne quitte jamais votre appareil.
+* **Dernière Version Installée de l'Application (versions antérieures à la 0.12.0 uniquement) :** Les anciennes versions enregistraient le numéro de build de l'application pour détecter une mise à jour. La version actuelle n'enregistre plus et ne lit plus cette valeur, qui peut subsister sur les appareils mis à jour depuis une ancienne version jusqu'à l'effacement des données de l'application.
 
 Ces données stockées localement :
 
-* Restent exclusivement sur l'appareil de l'utilisateur
+* Sont stockées sur l'appareil de l'utilisateur ; si la sauvegarde du système Android est activée, elles peuvent aussi être incluses dans la sauvegarde de votre propre compte Google, à laquelle nous n'avons pas accès
 * Ne sont pas transmises à nos serveurs
 * Ne sont pas partagées avec des tiers par nos soins
 * Sont entièrement sous le contrôle de l'utilisateur
@@ -854,7 +869,7 @@ Pour se conformer au RGPD et à la LGPD, Calculator Leankar présente une **boî
 * Au premier lancement, une boîte de dialogue demande si vous acceptez ou refusez les publicités.
 * Si vous **acceptez**, le SDK Unity LevelPlay est initialisé et des bannières publicitaires peuvent s'afficher. Votre choix est également transmis à Unity LevelPlay comme signal de consentement RGPD pour le réseau Unity Ads.
 * Si vous **refusez**, le SDK publicitaire n'est **pas initialisé** et **aucune publicité n'est affichée** — il n'existe pas d'alternative de publicités non personnalisées.
-* Votre choix de consentement est stocké localement sur votre appareil (sous la forme d'un simple indicateur accepté/refusé) et réappliqué automatiquement à chaque démarrage de l'application. Il peut être modifié en effaçant les données locales de l'application, ce qui déclenche à nouveau la boîte de dialogue de consentement au prochain lancement.
+* Votre choix de consentement est stocké localement sur votre appareil (sous la forme d'un simple indicateur accepté/refusé) et réappliqué automatiquement à chaque démarrage de l'application. Vous pouvez le modifier à tout moment dans **Paramètres → Publicités → Afficher les publicités**. Si vous le désactivez, la bannière n'est plus affichée et le SDK publicitaire n'est pas initialisé au prochain démarrage de l'application.
 * Tout ce processus ne s'applique qu'à la version Android de l'application, seule plateforme sur laquelle des publicités existent actuellement.
 
 ---
@@ -891,7 +906,7 @@ Nous ne faisons pas ce qui suit :
 
 ### Stockage
 
-Toutes les données de l'application sont stockées localement sur l'appareil de l'utilisateur. Calculator Leankar n'utilise ni stockage en nuage, ni bases de données distantes, ni serveurs propres.
+Toutes les données de l'application sont stockées localement sur l'appareil de l'utilisateur. Calculator Leankar n'utilise ni stockage en nuage, ni bases de données distantes, ni serveurs propres. La sauvegarde du système Android, que vous gérez dans les paramètres de l'appareil, peut conserver une copie de ces données dans votre compte Google.
 
 ### Mesures de Sécurité
 
@@ -907,7 +922,7 @@ Les utilisateurs peuvent supprimer les données stockées localement à tout mom
 
 * En utilisant la fonction **Effacer l'Historique** dans l'application
 * En effaçant les données de l'application via les paramètres du système de l'appareil
-* En désinstallant l'application, ce qui supprime automatiquement toutes les données locales
+* En désinstallant l'application, ce qui supprime toutes les données locales de l'appareil (une copie dans la sauvegarde de votre compte Google, le cas échéant, peut être restaurée lors d'une réinstallation et se gère dans votre compte Google)
 
 Remarque : les données publicitaires collectées par Unity LevelPlay sont soumises aux propres politiques de conservation et de suppression de Unity, et ne s'appliquent qu'à la version Android de l'application.
 
@@ -921,6 +936,11 @@ Calculator Leankar ne demande que les autorisations nécessaires à son fonction
 |---|---|
 | `INTERNET` | Nécessaire pour que Unity LevelPlay charge et affiche les bannières publicitaires |
 | `com.google.android.gms.permission.AD_ID` | Permet l'accès à l'Android Advertising ID, utilisé par Unity LevelPlay pour la diffusion et la mesure des publicités |
+| `ACCESS_NETWORK_STATE` | Ajoutée par le SDK publicitaire pour vérifier si une connexion est disponible |
+| `ACCESS_ADSERVICES_TOPICS`, `ACCESS_ADSERVICES_ATTRIBUTION` | Ajoutées par le SDK publicitaire pour les interfaces de confidentialité publicitaire d'Android (Topics et Attribution) |
+| `WAKE_LOCK`, `RECEIVE_BOOT_COMPLETED`, `FOREGROUND_SERVICE` | Ajoutées par une bibliothèque de support du SDK publicitaire (Android WorkManager) pour exécuter ses tâches en arrière-plan |
+
+Aucune de ces autorisations n'affiche de demande d'autorisation sur l'appareil.
 
 L'application ne demande **pas** l'accès à :
 
@@ -987,7 +1007,7 @@ En vertu du RGPD et de la LGPD, vous avez le droit de :
 
 * **Accéder** aux données stockées localement dans l'application
 * **Supprimer** les données stockées localement à tout moment (voir « Suppression des Données »)
-* **Retirer votre consentement** aux publicités à tout moment en effaçant les données locales de l'application, ce qui réaffiche la boîte de dialogue de consentement
+* **Retirer votre consentement** aux publicités à tout moment dans l'application, sous Paramètres → Publicités → Afficher les publicités
 * **Cesser d'utiliser** l'application librement
 
 Pour les données collectées par Unity LevelPlay, exercez vos droits directement via les moyens indiqués dans la [Politique de Confidentialité de Unity](https://unity.com/legal/game-player-privacy-policy).
@@ -1027,8 +1047,8 @@ Cette Politique de Confidentialité est conçue pour respecter les exigences de 
 
 ---
 
-**Date d'Entrée en Vigueur :** 10 septembre 2026
-**Applicable à :** Calculator Leankar v0.11.1+
+**Date d'Entrée en Vigueur :** 24 décembre 2026
+**Applicable à :** Calculator Leankar v0.13.0+
 
 ---
 
@@ -1036,7 +1056,7 @@ Cette Politique de Confidentialité est conçue pour respecter les exigences de 
 
 # Informativa sulla Privacy – Calculator Leankar
 
-**Ultimo Aggiornamento:** 10 settembre 2026
+**Ultimo Aggiornamento:** 24 dicembre 2026
 
 ---
 
@@ -1072,11 +1092,11 @@ L'applicazione memorizza **solo dati limitati localmente sul tuo dispositivo** t
 * **Preferenza del Tema:** Selezione del tema chiaro, scuro o predefinito di sistema.
 * **Preferenza della Lingua:** Lingua di visualizzazione selezionata (portoghese, inglese, spagnolo, italiano o francese).
 * **Stato del Consenso per gli Annunci:** Se hai concesso o rifiutato il consenso per gli annunci, come richiesto dal GDPR e dalla LGPD.
-* **Ultima Versione dell'App Installata:** Il numero di build dell'app, utilizzato internamente per rilevare una nuova installazione o un aggiornamento (ad esempio, per applicare il tema predefinito dopo un aggiornamento). Questo valore non lascia mai il tuo dispositivo.
+* **Ultima Versione dell'App Installata (solo versioni precedenti alla 0.12.0):** Le versioni precedenti salvavano il numero di build dell'app per rilevare un aggiornamento. La versione attuale non registra e non legge più questo valore, che può rimanere sui dispositivi aggiornati da una versione precedente finché non vengono cancellati i dati dell'app.
 
 Questi dati memorizzati localmente:
 
-* Rimangono esclusivamente sul dispositivo dell'utente
+* Sono memorizzati sul dispositivo dell'utente; se il backup del sistema Android è attivo, possono essere inclusi anche nel backup del tuo account Google, a cui non abbiamo accesso
 * Non vengono trasmessi ai nostri server
 * Non vengono condivisi con terze parti da parte nostra
 * Sono interamente sotto il controllo dell'utente
@@ -1113,7 +1133,7 @@ Per conformarsi al GDPR e alla LGPD, Calculator Leankar presenta una **finestra 
 * Al primo avvio, una finestra di dialogo chiede se accetti o rifiuti gli annunci.
 * Se **accetti**, l'SDK di Unity LevelPlay viene inizializzato e possono essere mostrati annunci banner. La tua scelta viene inoltre inoltrata a Unity LevelPlay come segnale di consenso GDPR per la rete Unity Ads.
 * Se **rifiuti**, l'SDK pubblicitario **non viene inizializzato** e **non viene mostrato alcun annuncio** — non esiste un'alternativa di annunci non personalizzati.
-* La tua scelta di consenso viene memorizzata localmente sul tuo dispositivo (come un semplice indicatore accettato/rifiutato) e riapplicata automaticamente ad ogni avvio dell'app. Può essere modificata cancellando i dati locali dell'app, il che fa apparire nuovamente la finestra di dialogo di consenso al successivo avvio.
+* La tua scelta di consenso viene memorizzata localmente sul tuo dispositivo (come un semplice indicatore accettato/rifiutato) e riapplicata automaticamente ad ogni avvio dell'app. Puoi modificarla in qualsiasi momento in **Impostazioni → Annunci → Mostra annunci**. Se la disattivi, il banner non viene più mostrato e l'SDK pubblicitario non viene inizializzato al successivo avvio dell'app.
 * Questo intero flusso si applica solo alla versione Android dell'app, l'unica piattaforma in cui esistono attualmente annunci.
 
 ---
@@ -1150,7 +1170,7 @@ Noi non:
 
 ### Archiviazione
 
-Tutti i dati dell'app vengono memorizzati localmente sul dispositivo dell'utente. Calculator Leankar non utilizza archiviazione cloud, database remoti o server propri.
+Tutti i dati dell'app vengono memorizzati localmente sul dispositivo dell'utente. Calculator Leankar non utilizza archiviazione cloud, database remoti o server propri. Il backup del sistema Android, gestito da te nelle impostazioni del dispositivo, può conservare una copia di questi dati nel tuo account Google.
 
 ### Misure di Sicurezza
 
@@ -1166,7 +1186,7 @@ Gli utenti possono cancellare i dati memorizzati localmente in qualsiasi momento
 
 * Utilizzando la funzione **Cancella Cronologia** all'interno dell'app
 * Cancellando i dati dell'app tramite le impostazioni di sistema del dispositivo
-* Disinstallando l'applicazione, il che rimuove automaticamente tutti i dati locali
+* Disinstallando l'applicazione, il che rimuove tutti i dati locali dal dispositivo (un'eventuale copia nel backup del tuo account Google può essere ripristinata alla reinstallazione e si gestisce nel tuo account Google)
 
 Nota: i dati relativi agli annunci raccolti da Unity LevelPlay sono soggetti alle politiche di conservazione ed eliminazione di Unity e si applicano solo alla versione Android dell'app.
 
@@ -1180,6 +1200,11 @@ Calculator Leankar richiede solo le autorizzazioni necessarie per il suo funzion
 |---|---|
 | `INTERNET` | Necessaria a Unity LevelPlay per caricare e mostrare annunci banner |
 | `com.google.android.gms.permission.AD_ID` | Consente l'accesso all'Android Advertising ID, utilizzato da Unity LevelPlay per la consegna e la misurazione degli annunci |
+| `ACCESS_NETWORK_STATE` | Aggiunta dall'SDK pubblicitario per verificare se è disponibile una connessione |
+| `ACCESS_ADSERVICES_TOPICS`, `ACCESS_ADSERVICES_ATTRIBUTION` | Aggiunte dall'SDK pubblicitario per le interfacce di privacy pubblicitaria di Android (Topics e Attribution) |
+| `WAKE_LOCK`, `RECEIVE_BOOT_COMPLETED`, `FOREGROUND_SERVICE` | Aggiunte da una libreria di supporto dell'SDK pubblicitario (Android WorkManager) per eseguire le sue attività in background |
+
+Nessuna di queste autorizzazioni mostra una richiesta di autorizzazione sul dispositivo.
 
 L'applicazione **non** richiede l'accesso a:
 
@@ -1246,7 +1271,7 @@ Ai sensi del GDPR e della LGPD, hai il diritto di:
 
 * **Accedere** ai dati memorizzati localmente nell'app
 * **Eliminare** i dati memorizzati localmente in qualsiasi momento (vedi "Cancellazione dei Dati")
-* **Revocare il consenso** per gli annunci in qualsiasi momento, cancellando i dati locali dell'app, il che fa riapparire la finestra di dialogo di consenso
+* **Revocare il consenso** per gli annunci in qualsiasi momento nell'app, in Impostazioni → Annunci → Mostra annunci
 * **Smettere di utilizzare** l'applicazione liberamente
 
 Per i dati raccolti da Unity LevelPlay, esercita i tuoi diritti direttamente tramite gli strumenti indicati nella [Informativa sulla Privacy di Unity](https://unity.com/legal/game-player-privacy-policy).
@@ -1286,5 +1311,5 @@ Questa Informativa sulla Privacy è stata redatta per conformarsi ai requisiti d
 
 ---
 
-**Data di Entrata in Vigore:** 10 settembre 2026
-**Applicabile a:** Calculator Leankar v0.11.1+
+**Data di Entrata in Vigore:** 24 dicembre 2026
+**Applicabile a:** Calculator Leankar v0.13.0+
